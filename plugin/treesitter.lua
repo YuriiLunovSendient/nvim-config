@@ -39,6 +39,7 @@ vim.api.nvim_create_autocmd("FileType", {
 	pattern = {
 		"lua",
 		"javascript",
+		"javascriptreact",
 		"typescript",
 		"typescriptreact",
 		"html",
